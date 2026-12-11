@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Meta>
+  <Schedules />
+  <Attendance>
+    <Item MaCa="CL003" MaNV="NV002" Ngay="2026-10-21" GioVao="18:00" GioRa="21:51" TrangThai="Chấm lúc 21:51 (Đã ghi nhận)" GhiChu="" />
+    <Item MaCa="CL003" MaNV="NV004" Ngay="2026-10-21" GioVao="18:00" GioRa="21:51" TrangThai="Chấm lúc 21:51 (Đã ghi nhận)" GhiChu="" />
+    <Item MaCa="CL003" MaNV="NV001" Ngay="2026-10-22" GioVao="18:00" GioRa="20:08" TrangThai="Chấm lúc 20:08 (Đã ghi nhận)" GhiChu="" />
+    <Item MaCa="CL003" MaNV="NV002" Ngay="2026-10-22" GioVao="18:00" GioRa="20:14" TrangThai="Chấm lúc 20:14 (Đã ghi nhận)" GhiChu="" />
+    <Item MaCa="CL003" MaNV="NV004" Ngay="2026-10-22" GioVao="18:00" GioRa="20:17" TrangThai="Chấm lúc 20:17 (Đã ghi nhận)" GhiChu="" />
+    <Item MaCa="CL001" MaNV="NV002" Ngay="2026-11-11" GioVao="08:00" GioRa="07:47" TrangThai="Chấm lúc 07:47 (Đã ghi nhận)" GhiChu="" />
+    <Item MaCa="CL001" MaNV="NV002" Ngay="2026-11-25" GioVao="08:00" GioRa="08:02" TrangThai="Chấm lúc 08:02 (Đã ghi nhận)" GhiChu="" />
+    <Item MaCa="CL001" MaNV="NV004" Ngay="2026-11-25" GioVao="08:00" GioRa="08:03" TrangThai="Chấm lúc 08:03 (Đã ghi nhận)" GhiChu="" />
+    <Item MaCa="CL001" MaNV="NV003" Ngay="2026-11-25" GioVao="08:00" GioRa="08:21" TrangThai="Chấm lúc 08:21 (Đã ghi nhận)" GhiChu="" />
+    <Item MaCa="CL001" MaNV="NV001" Ngay="2026-11-25" GioVao="08:00" GioRa="08:22" TrangThai="Chấm lúc 08:22 (Đã ghi nhận)" GhiChu="" />
+    <Item MaCa="CL001" MaNV="NV006" Ngay="2026-11-25" GioVao="08:00" GioRa="08:32" TrangThai="Chấm lúc 08:32 (Đã ghi nhận)" GhiChu="" />
+    <Item MaCa="CL003" MaNV="NV003" Ngay="2026-11-28" GioVao="18:00" GioRa="19:17" TrangThai="Chấm lúc 19:17 (Đã ghi nhận)" GhiChu="" />
+    <Item MaCa="CL003" MaNV="NV004" Ngay="2026-11-28" GioVao="18:00" GioRa="19:18" TrangThai="Chấm lúc 19:18 (Đã ghi nhận)" GhiChu="" />
+    <Item MaCa="CL003" MaNV="NV001" Ngay="2026-11-28" GioVao="18:00" GioRa="19:18" TrangThai="Chấm lúc 19:18 (Đã ghi nhận)" GhiChu="" />
+    <Item MaCa="CL001" MaNV="NV001" Ngay="2026-12-11" GioVao="08:00" GioRa="09:00" TrangThai="Chấm lúc 09:00 (Đã ghi nhận)" GhiChu="" />
+    <Item MaCa="CL001" MaNV="NV006" Ngay="2026-12-11" GioVao="08:00" GioRa="09:01" TrangThai="Chấm lúc 09:01 (Đã ghi nhận)" GhiChu="" />
+    <Item MaCa="CL001" MaNV="NV002" Ngay="2026-12-11" GioVao="08:00" GioRa="09:02" TrangThai="Chấm lúc 09:02 (Đã ghi nhận)" GhiChu="" />
+  </Attendance>
+  <ApprovedPayrolls />
+</Meta>
